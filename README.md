@@ -1,5 +1,7 @@
 # 🎈 Blank app template
 
+Note: wireless ou app was migrated to required Python version to be able to host it on Streamlit cloud service.
+
 A simple Streamlit app template for you to modify!
 
 [![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://blank-app-template.streamlit.app/)
